@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('assets/main-back.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    color: #333;
+}
+
+.quiz-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cell {
+    border: 2px solid #fff;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    color: white;
+}
+
+.cell:hover {
+    transform: scale(1.05);
+}
+
+
+.cell:nth-child(6n+1) { background-color: #ff6b6b; }
+.cell:nth-child(6n+2) { background-color: #feca57; }
+.cell:nth-child(6n+3) { background-color: #1dd1a1; }
+.cell:nth-child(6n+4) { background-color: #54a0ff; }
+.cell:nth-child(6n+5) { background-color: #5f27cd; }
+.cell:nth-child(6n+6) { background-color: #576574; }
+
+.marble {
+    background-color: whitesmoke ; 
+    background-size: cover;
+    color: white;
+    font-weight: bold;
+}

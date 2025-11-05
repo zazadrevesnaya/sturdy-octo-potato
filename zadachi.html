@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Викторина</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Выбери вопрос</h1>
+        <div class="quiz-grid" id="quiz-grid">
+            <div class="cell category">грузинская кухня</div>
+            <div class="cell" id="Грузинская кухня-100" onclick="showQuestion('Грузинская кухня', 100)">100</div>
+            <div class="cell" id="Грузинская кухня-200" onclick="showQuestion('Грузинская кухня', 200)">200</div>
+            <div class="cell" id="Грузинская кухня-300" onclick="showQuestion('Грузинская кухня', 300)">300</div>
+            <div class="cell" id="Грузинская кухня-400" onclick="showQuestion('Грузинская кухня', 400)">400</div>
+            <div class="cell" id="Грузинская кухня-500" onclick="showQuestion('Грузинская кухня', 500)">500</div>
+
+            <div class="cell category">страны</div>
+            <div class="cell" id="Страны-100" onclick="showQuestion('Страны', 100)">100</div>
+            <div class="cell" id="Страны-200" onclick="showQuestion('Страны', 200)">200</div>
+            <div class="cell" id="Страны-300" onclick="showQuestion('Страны', 300)">300</div>
+            <div class="cell" id="Страны-400" onclick="showQuestion('Страны', 400)">400</div>
+            <div class="cell" id="Страны-500" onclick="showQuestion('Страны', 500)">500</div>
+
+            <div class="cell category">танки</div>
+            <div class="cell" id="Танки-100" onclick="showQuestion('Танки', 100)">100</div>
+            <div class="cell" id="Танки-200" onclick="showQuestion('Танки', 200)">200</div>
+            <div class="cell" id="Танки-300" onclick="showQuestion('Танки', 300)">300</div>
+            <div class="cell" id="Танки-400" onclick="showQuestion('Танки', 400)">400</div>
+            <div class="cell" id="Танки-500" onclick="showQuestion('Танки', 500)">500</div>
+
+            <div class="cell category">специи</div>
+            <div class="cell" id="Специи-100" onclick="showQuestion('Специи', 100)">100</div>
+            <div class="cell" id="Специи-200" onclick="showQuestion('Специи', 200)">200</div>
+            <div class="cell" id="Специи-300" onclick="showQuestion('Специи', 300)">300</div>
+            <div class="cell" id="Специи-400" onclick="showQuestion('Специи', 400)">400</div>
+            <div class="cell" id="Специи-500" onclick="showQuestion('Специи', 500)">500</div>
+
+            <div class="cell category">ядерная физика</div>
+            <div class="cell" id="Ядерная физика-100" onclick="showQuestion('Ядерная физика', 100)">100</div>
+            <div class="cell" id="Ядерная физика-200" onclick="showQuestion('Ядерная физика', 200)">200</div>
+            <div class="cell" id="Ядерная физика-300" onclick="showQuestion('Ядерная физика', 300)">300</div>
+            <div class="cell" id="Ядерная физика-400" onclick="showQuestion('Ядерная физика', 400)">400</div>
+            <div class="cell" id="Ядерная физика-500" onclick="showQuestion('Ядерная физика', 500)">500</div>
+        </div>
+
+        <div id="question-container" style="display: none;">
+            <p id="question-text">Вопрос появится здесь</p>
+            <div id="answers"></div>
+            <button onclick="checkAnswer()">Ответить</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
